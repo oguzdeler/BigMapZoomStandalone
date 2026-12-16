@@ -31,7 +31,7 @@ The compiled DLL will be output to `bin/Release/BigMapZoomStandalone.dll`.
 
 ## AI Assistance Declaration
 
-In accordance with the NOMNOM Mod Submission Acceptance Policy, AI assistance was used for code optimization, build/release preparation, and documentation.
+AI assistance was used for code optimization, build/release preparation, and documentation.
 
 ## License
 
