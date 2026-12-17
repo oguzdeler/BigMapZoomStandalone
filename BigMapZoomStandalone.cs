@@ -12,7 +12,7 @@ namespace BigMapZoomStandalone
     {
         public const string PluginGuid = "com.nuclearoption.bigmapzoom.standalone";
         public const string PluginName = "Big Map Zoom Control";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.0.1";
 
         internal static ConfigEntry<float> ZoomMultiplier;
         internal static ManualLogSource PluginLog;
