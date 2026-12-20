@@ -1,3 +1,8 @@
+I made a new mod containing the feature, so this become obsolete and won't be updated.
+
+[Tactical Map MFD](https://github.com/oguzdeler/TacticalMapMFD)
+
+
 # Big Map Zoom Control (`BigMapZoomStandalone`)
 
 A lightweight BepInEx 5 plugin for **Nuclear Option** that multiplies mouse-wheel zoom speed on the full-screen tactical map (`DynamicMap`). Designed especially for oversized custom maps where vanilla scroll-wheel zooming takes too many notches to zoom in or out.
